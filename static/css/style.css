@@ -1,0 +1,282 @@
+/* ===================================
+   Google Font
+=================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+/* ===================================
+   Body
+=================================== */
+
+body{
+
+    background:linear-gradient(135deg,#0F4C81,#1E88E5,#64B5F6);
+
+    min-height:100vh;
+
+}
+
+/* ===================================
+   Navbar
+=================================== */
+
+.navbar{
+
+    background:#0B3C6F;
+
+}
+
+.navbar-brand{
+
+    font-size:28px;
+
+    font-weight:bold;
+
+}
+
+.nav-link{
+
+    color:white !important;
+
+    margin-left:15px;
+
+    transition:.3s;
+
+}
+
+.nav-link:hover{
+
+    color:#FFD54F !important;
+
+}
+
+/* ===================================
+Hero Section
+=================================== */
+
+.hero{
+
+    color:white;
+
+    padding:70px 0;
+
+}
+
+.hero h1{
+
+    font-size:50px;
+
+    font-weight:700;
+
+}
+
+.hero p{
+
+    font-size:20px;
+
+    margin-top:20px;
+
+}
+
+.hero-image{
+
+    width:300px;
+
+    animation:float 4s infinite;
+
+}
+
+/* ===================================
+Animation
+=================================== */
+
+@keyframes float{
+
+0%{
+
+transform:translateY(0px);
+
+}
+
+50%{
+
+transform:translateY(-15px);
+
+}
+
+100%{
+
+transform:translateY(0px);
+
+}
+
+}
+
+/* ===================================
+Prediction Card
+=================================== */
+
+.prediction-card{
+
+    margin-top:-40px;
+
+    margin-bottom:50px;
+
+    border:none;
+
+    border-radius:20px;
+
+    background:rgba(255,255,255,.95);
+
+    backdrop-filter:blur(12px);
+
+    padding:20px;
+
+}
+
+/* ===================================
+Card Title
+=================================== */
+
+.prediction-card h2{
+
+    color:#0B5394;
+
+    font-weight:bold;
+
+}
+
+/* ===================================
+Input
+=================================== */
+
+.form-control{
+
+    height:50px;
+
+    border-radius:10px;
+
+}
+
+.form-select{
+
+    height:50px;
+
+    border-radius:10px;
+
+}
+
+.form-label{
+
+    font-weight:600;
+
+    color:#0B3C6F;
+
+}
+
+/* ===================================
+Button
+=================================== */
+
+.btn-primary{
+
+    background:#1565C0;
+
+    border:none;
+
+    padding:15px 50px;
+
+    border-radius:10px;
+
+    font-size:20px;
+
+    transition:.3s;
+
+}
+
+.btn-primary:hover{
+
+    background:#0D47A1;
+
+    transform:scale(1.05);
+
+}
+
+/* ===================================
+Footer
+=================================== */
+
+footer{
+
+    text-align:center;
+
+    padding:25px;
+
+    color:white;
+
+    font-size:17px;
+
+}
+
+/* ===================================
+Responsive
+=================================== */
+
+@media(max-width:992px){
+
+.hero{
+
+text-align:center;
+
+}
+
+.hero h1{
+
+font-size:38px;
+
+}
+
+.hero-image{
+
+width:220px;
+
+margin-top:30px;
+
+}
+
+}
+
+@media(max-width:768px){
+
+.prediction-card{
+
+margin-top:20px;
+
+}
+
+.hero{
+
+padding:40px 0;
+
+}
+
+.hero h1{
+
+font-size:30px;
+
+}
+
+.hero p{
+
+font-size:16px;
+
+}
+
+}
